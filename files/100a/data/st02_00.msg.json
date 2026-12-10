@@ -1,0 +1,169 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th10_100a",
+  "resource": "data/st02_00.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "しょっぱなから気持ち悪いなぁ"
+      ],
+      "translated_lines": [
+        "从一开始就觉得很不舒服啊。"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "ここら辺の空気が重い……",
+        "昼なのに光も届かないし"
+      ],
+      "translated_lines": [
+        "这个地方空气很沉闷……",
+        "明明是白天却暗无天日的。"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "あらあらまだ居たの？"
+      ],
+      "translated_lines": [
+        "哎呀哎呀你还在这啊？"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "さっき追い返したつもりだったのに"
+      ],
+      "translated_lines": [
+        "我刚才明明还费心赶你回去来着"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "いつ？"
+      ],
+      "translated_lines": [
+        "刚才？"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "まぁいつだって良いんだけどー",
+        "私は迷い込んだ人間を追い返しているの"
+      ],
+      "translated_lines": [
+        "算了，现在也是一样的……",
+        "我只是想把迷失在这里的人类引上回头路"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "迷い込んではいないわよ",
+        "私は山へ行きたいんだから"
+      ],
+      "translated_lines": [
+        "不是迷路了才来这里的",
+        "我是想要去山上的"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "人間が山に入ってどうするのよ",
+        "危ないわよ？"
+      ],
+      "translated_lines": [
+        "一个人类去山里边做什么啊",
+        "很危险的哦？"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "邪魔をするなら敵と見なすわよ"
+      ],
+      "translated_lines": [
+        "妨碍我的话，你就是我的敌人了哦？"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "私は人間の味方",
+        "人間の厄を受けて、神々に渡しているの"
+      ],
+      "translated_lines": [
+        "我是人类的朋友，",
+        "收揽人类的苦厄，并将其交诸众神"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "なんなら、",
+        "貴方の厄災も全て引き受けましょうか？"
+      ],
+      "translated_lines": [
+        "如果你需要的话，",
+        "我也可以代你承受所有的灾厄哦？"
+      ]
+    },
+    "text-011": {
+      "original_lines": [
+        "妖怪は私の敵",
+        "あんたは妖怪"
+      ],
+      "translated_lines": [
+        "妖怪是敌人",
+        "而你是妖怪"
+      ]
+    },
+    "text-012": {
+      "original_lines": [
+        "あっ、そう！"
+      ],
+      "translated_lines": [
+        "哦，这样啊！"
+      ]
+    },
+    "text-013": {
+      "original_lines": [
+        "私は親切に追い返そうとしただけなのに……"
+      ],
+      "translated_lines": [
+        "我可是出于一番好意才要赶你走的……"
+      ]
+    },
+    "text-014": {
+      "original_lines": [
+        "追い返されること自体が親切じゃないのよ"
+      ],
+      "translated_lines": [
+        "把人赶走这种事情原本就谈不上好意吧"
+      ]
+    },
+    "text-015": {
+      "original_lines": [
+        "これから先は神々の住む世界"
+      ],
+      "translated_lines": [
+        "此路通往众神栖居之所"
+      ]
+    },
+    "text-016": {
+      "original_lines": [
+        "後悔するよ",
+        "人間の行く所じゃないわ"
+      ],
+      "translated_lines": [
+        "你会后悔的",
+        "那并非人类可以涉足之地"
+      ]
+    },
+    "text-017": {
+      "original_lines": [
+        "あっそう",
+        "次はやっと妖怪の山に入るのね"
+      ],
+      "translated_lines": [
+        "啊，是么",
+        "接着总算能进入妖怪之山了"
+      ]
+    }
+  }
+}

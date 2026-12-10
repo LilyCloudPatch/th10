@@ -1,0 +1,95 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th10_100a",
+  "resource": "data/e03.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "　　翌朝の博麗神社。"
+      ],
+      "translated_lines": [
+        "　　第二天早晨的博丽神社。"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "　　結局、神様の力には全く歯が立たなかった魔理沙は"
+      ],
+      "translated_lines": [
+        "　　结果，面对神明的力量魔理沙毫无招架之力，"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "　　天狗達に見つからないように山を下りてきた。"
+      ],
+      "translated_lines": [
+        "　　躲避着天狗们的眼线下山去了。"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "霊夢　「何かお疲れね。昨日何処に行って何やらかしてたの？」"
+      ],
+      "translated_lines": [
+        "　灵梦  「看你很没精神啊。昨天到哪干了些什么事情吗？」"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "魔理沙「あ、いや。"
+      ],
+      "translated_lines": [
+        "魔理沙  「啊，没啊。"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "　　　　美味しいキュウリ求めて山へだな……」"
+      ],
+      "translated_lines": [
+        "　　　   只是去山里采好吃的小黄瓜……」"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "　　魔理沙は山に入って神様と戦ったことを隠した。"
+      ],
+      "translated_lines": [
+        "　　魔理沙隐瞒了去山里和神明战斗的事情。"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "　　いい加減な嘘の所為で――"
+      ],
+      "translated_lines": [
+        "　　为了能够圆上这个谎言——"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "　　美味しいキュウリをお裾分けしないといけなくなった。"
+      ],
+      "translated_lines": [
+        "　　只好把美味的小黄瓜分给了灵梦一些。"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "　　Ending　No.10　　嘘はいけません"
+      ],
+      "translated_lines": [
+        "　　Ending No.10 撒谎是不对的哟"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "　　ノーマル以上でノーコンティニュークリアを目指そう！"
+      ],
+      "translated_lines": [
+        "　　请以Normal以上难度的不续命通关为目标努力吧！"
+      ]
+    }
+  }
+}

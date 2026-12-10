@@ -1,0 +1,81 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th10_100a",
+  "resource": "data/e02.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "　　朝方の博麗神社。"
+      ],
+      "translated_lines": [
+        "　　早晨的博丽神社。"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "　　結局、神様に力でねじ伏せられてしまった霊夢は"
+      ],
+      "translated_lines": [
+        "　　结果，被神明的力量所降伏的灵梦"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "　　天狗達に石を投げられる中、寂しく戻ってきた。"
+      ],
+      "translated_lines": [
+        "　　在天狗们的投石驱中，黯然归来。"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "霊夢「あー悔しいったらありゃしない。",
+        "　　　神社、乗っ取られた方が幸せなのかな……？」"
+      ],
+      "translated_lines": [
+        "灵梦  「啊—事到如今懊悔也无济于事。",
+        "　　   难道神社被夺走会更好一点吗……？」"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "　　霊夢は、神社の行く先を案じながらも、再戦を心に決めた。"
+      ],
+      "translated_lines": [
+        "　　灵梦思忖着等待着神社的未来，同时决定再度展开战斗。"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "　　心に迷いがあると弾幕は避けられないと言うのに……"
+      ],
+      "translated_lines": [
+        "　　虽说心怀迷茫的话是不能躲避弹幕的……"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "　"
+      ],
+      "translated_lines": [
+        "　　"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "　　Ending　No.09　　悩みを抱えていませんか？"
+      ],
+      "translated_lines": [
+        "　　Ending No.09 莫非是心中有烦恼吗？"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "　　ノーマル以上でノーコンティニュークリアを目指そう！"
+      ],
+      "translated_lines": [
+        "　　请以Normal以上难度的不续命通关为目标努力吧！"
+      ]
+    }
+  }
+}

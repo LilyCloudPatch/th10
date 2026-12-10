@@ -1,0 +1,291 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th10_100a",
+  "resource": "data/e08.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "　　博麗神社。"
+      ],
+      "translated_lines": [
+        "　　博丽神社。"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "　　幻想郷の東の境に位置する神社である。"
+      ],
+      "translated_lines": [
+        "　　坐落于幻想乡东部边境的神社。"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "　　妖怪の山に少し後れて、神社の木々も紅く色付いていた。"
+      ],
+      "translated_lines": [
+        "　　继妖怪之山后，生于神社的树木也逐渐被红色渲染。"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "　　神社の端っこに何やら見慣れない物が建てられている。"
+      ],
+      "translated_lines": [
+        "　　在神社的角落，不知何时建起了一个眼生的东西。"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "魔理沙「――なんだこの大きな鳥の巣箱は？」"
+      ],
+      "translated_lines": [
+        "魔理沙  「——这么大个的鸟屋是干啥的？」"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "霊夢　「巣箱じゃないわよ。"
+      ],
+      "translated_lines": [
+        "　灵梦  「才不是鸟屋啦。"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "　　　　これはうちの神社の救世主」"
+      ],
+      "translated_lines": [
+        "　　　   这可是我的神社的救世主啊。」"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "魔理沙「……随分と四角くなったもんだな。救世主も」"
+      ],
+      "translated_lines": [
+        "魔理沙  「……原来救世主长得如此有棱有角啊。」"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "霊夢　「いくら何でも信仰心が失われっぱなしじゃねぇ。"
+      ],
+      "translated_lines": [
+        "　灵梦  「因为不管怎么说也不可以让信仰再这么流失下去。"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "　　　　この神社だって、ただの小屋になってしまうし」"
+      ],
+      "translated_lines": [
+        "　　　   否则这间神社不就真的成了一般的小屋了吗。」"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "魔理沙「で、この巣箱型救世主は、何の意味があるんだ？」"
+      ],
+      "translated_lines": [
+        "魔理沙  「那，这个鸟屋型的救世主，代表什么意思？」"
+      ]
+    },
+    "text-011": {
+      "original_lines": [
+        "霊夢　「どうやって信仰心を取り戻せるか色々悩んだ結果、"
+      ],
+      "translated_lines": [
+        "　灵梦  「为如何能取回信仰心而伤了半天的脑筋，"
+      ]
+    },
+    "text-012": {
+      "original_lines": [
+        "　　　　新しい神様の力もお借りする事にしたの」"
+      ],
+      "translated_lines": [
+        "　　　   结果还是决定借助那个新的神的力量了。」"
+      ]
+    },
+    "text-013": {
+      "original_lines": [
+        "魔理沙「新しい神様だって？」"
+      ],
+      "translated_lines": [
+        "魔理沙  「新的神？」"
+      ]
+    },
+    "text-014": {
+      "original_lines": [
+        "霊夢　「これは、小さな神社みたいなもんね。神社内神社」"
+      ],
+      "translated_lines": [
+        "　灵梦  「这就是迷你神社那样的东西，神社里的神社。」"
+      ]
+    },
+    "text-015": {
+      "original_lines": [
+        "魔理沙「そんなもん、ほいほい造れるもんなのか？」"
+      ],
+      "translated_lines": [
+        "魔理沙  「这种玩意，三下五除二就能造出来了？」"
+      ]
+    },
+    "text-016": {
+      "original_lines": [
+        "霊夢　「造ったわよ？」"
+      ],
+      "translated_lines": [
+        "　灵梦  「这不就造好了吗？」"
+      ]
+    },
+    "text-017": {
+      "original_lines": [
+        "魔理沙「造られてるけどさ」"
+      ],
+      "translated_lines": [
+        "魔理沙  「造好是造好了……」"
+      ]
+    },
+    "text-018": {
+      "original_lines": [
+        "霊夢　「神社は結構融通が利く代物らしいのよ。"
+      ],
+      "translated_lines": [
+        "　灵梦  「神社还真是通融性很强呢。"
+      ]
+    },
+    "text-019": {
+      "original_lines": [
+        "　　　　この神様も、私の神社を乗っ取らなくても"
+      ],
+      "translated_lines": [
+        "　　　   那个神也说了，即使不夺取我的神社，"
+      ]
+    },
+    "text-020": {
+      "original_lines": [
+        "　　　　ちっちゃい社でもあればそこに宿れる、って言ってた」"
+      ],
+      "translated_lines": [
+        "　　　   只要有个小小的神社就足够她在那里栖足。」"
+      ]
+    },
+    "text-021": {
+      "original_lines": [
+        "魔理沙「それで、本当にちっちゃな社を造ったのか。"
+      ],
+      "translated_lines": [
+        "魔理沙  「所以，你就真的造了个小神社啊？"
+      ]
+    },
+    "text-022": {
+      "original_lines": [
+        "　　　　でも、そんなんで信仰心は回復するのか？」"
+      ],
+      "translated_lines": [
+        "　　　   可是那真的够使信仰心得以回复吗？」"
+      ]
+    },
+    "text-023": {
+      "original_lines": [
+        "霊夢　「さあねぇ。物は試しでしょ？」"
+      ],
+      "translated_lines": [
+        "　灵梦  「天晓得。万物都要试了才知道嘛。」"
+      ]
+    },
+    "text-024": {
+      "original_lines": [
+        "魔理沙「こんなちっちゃな分社"
+      ],
+      "translated_lines": [
+        "魔理沙  「这种不起眼的分社"
+      ]
+    },
+    "text-025": {
+      "original_lines": [
+        "　　　　流石に嫌がるんじゃないかねぇ……"
+      ],
+      "translated_lines": [
+        "　　　   真的不会被嫌弃的吗……"
+      ]
+    },
+    "text-026": {
+      "original_lines": [
+        "　　　　もしかして、わざと小さくしたとか？」"
+      ],
+      "translated_lines": [
+        "　　　   或者说难道，你故意建得这么丁点？」"
+      ]
+    },
+    "text-027": {
+      "original_lines": [
+        "霊夢　「何の事？」"
+      ],
+      "translated_lines": [
+        "　灵梦  「啥意思？」"
+      ]
+    },
+    "text-028": {
+      "original_lines": [
+        "　　神様は宿る建物には特に拘らないが、余りみすぼらしいと",
+        "　　人間の信仰も集まらないし、流石に嫌がるだろう。"
+      ],
+      "translated_lines": [
+        "　　虽说神明的栖居不拘于场所，但是过于寒酸的地方，",
+        "　　无法收集到人们的信仰，纵是神明也会嫌弃吧。"
+      ]
+    },
+    "text-029": {
+      "original_lines": [
+        "　　霊夢もそんな事は判っているのだが、何となく腹が立ったのか"
+      ],
+      "translated_lines": [
+        "　　灵梦心里也应该明白这一点，但还是觉得一口气咽不下，"
+      ]
+    },
+    "text-030": {
+      "original_lines": [
+        "　　無意識に神奈子に嫌がらせをしていた。"
+      ],
+      "translated_lines": [
+        "　　无意识地想惹得神奈子不喜欢吧。"
+      ]
+    },
+    "text-031": {
+      "original_lines": [
+        "　　しかし、この分社は思いのほか好評で、僅かにだが",
+        "　　里の人間も訪れるようになった。"
+      ],
+      "translated_lines": [
+        "　　但是，这间分社却意外地受到了好评，虽说寥寥无几，",
+        "　　但神社也有村里来的参拜客了。"
+      ]
+    },
+    "text-032": {
+      "original_lines": [
+        "　　神徳は、風雨の守り神で五穀豊穣、武運（弾幕）の神と欲張り。"
+      ],
+      "translated_lines": [
+        "　　神德乃是，风雨之守护神所赐五谷丰登，武运（弹幕）之神所赐胜利。"
+      ]
+    },
+    "text-033": {
+      "original_lines": [
+        "　　Ending　No.03　　神様は神徳（御利益）が全てだよね"
+      ],
+      "translated_lines": [
+        "　　Ending No.03 所谓神明，神德（利益）就是全部呢"
+      ]
+    },
+    "text-034": {
+      "original_lines": [
+        "　　　　　オールクリアおめでとう！　流石だね！"
+      ],
+      "translated_lines": [
+        "　　　   　恭喜你通关成功！干得漂亮！"
+      ]
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th10_100a",
+  "resource": "data/st01_01.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "何だろう",
+        "久しぶりなんで調子がそこそこだぜ"
+      ],
+      "translated_lines": [
+        "怎么说呢……",
+        "好日子过惯了所以状态差强人意咧"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "いきなり強い奴とか出てきてくれないかねぇ"
+      ],
+      "translated_lines": [
+        "应该不会突然窜出来个不好对付的家伙吧"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "随分と余裕だ事"
+      ],
+      "translated_lines": [
+        "你还真是悠闲啊"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "妖怪に怯えながら行動する人間の癖に"
+      ],
+      "translated_lines": [
+        "明明只是是个怕妖怪却硬着头皮乱来的人类"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "妖怪以外にも怯えるぜ"
+      ],
+      "translated_lines": [
+        "我也不光是怕妖怪咧"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "あんたが向かおうとしている場所にいる",
+        "妖怪は、今までの妖怪とは訳が違うわよ"
+      ],
+      "translated_lines": [
+        "你所前进的方向将遇到的妖怪",
+        "与以往见识到的不可同日而语"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "それは楽しみだな",
+        "お前も妖怪より強いんだろう？"
+      ],
+      "translated_lines": [
+        "那我真是跃跃欲试",
+        "而且你也是比妖怪强的角色吧？"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "私はただの八百万分の一の神",
+        "この先は、神様がごろごろしているんだから"
+      ],
+      "translated_lines": [
+        "我只是八百万神明的其中一员",
+        "在我前面还有数不清的神明"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "こいつみたいな奴がごろごろしているのか"
+      ],
+      "translated_lines": [
+        "也就是还要面对数不清的她这种程度的家伙吗"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "余り期待できないな"
+      ],
+      "translated_lines": [
+        "真是提不起干劲呐"
+      ]
+    }
+  }
+}

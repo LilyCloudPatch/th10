@@ -1,0 +1,299 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th10_100a",
+  "resource": "data/e09.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "　　妖怪の山。"
+      ],
+      "translated_lines": [
+        "　　妖怪之山。"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "　　河童や天狗など、幻想郷屈指の妖怪軍団が住み着く山。"
+      ],
+      "translated_lines": [
+        "　　河童及天狗这几个幻想乡数一数二的妖怪军团居住的山。"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "　　山の妖怪達は人間を襲ったりする事は無いのだが、"
+      ],
+      "translated_lines": [
+        "　　虽然山里的妖怪并没有袭击过人类，"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "　　山に入られる事だけは認めず、とたんに排斥しようとする。"
+      ],
+      "translated_lines": [
+        "　　但他们决不允许人类进入山中，如有发现立即赶走。"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "　　魔理沙はそれを見て味を占め、また入ろうとしていた。"
+      ],
+      "translated_lines": [
+        "　　眼见这种情况的魔理沙食髓知味，打算再次混进山里。"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "にとり「駄目だって、ここから先は人間が入る場所じゃないからさ」"
+      ],
+      "translated_lines": [
+        "　荷取  「不行啦，再往前的地方不许人类进入！」"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "魔理沙「まあ、いいじゃん。"
+      ],
+      "translated_lines": [
+        "魔理沙  「咋啦、有什么关系嘛。"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "　　　　この間だって通してくれたんだし」"
+      ],
+      "translated_lines": [
+        "　　　   之前不是也放我进去过吗」"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "にとり「通してくれた？"
+      ],
+      "translated_lines": [
+        "　荷取  「我放你过去？"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "　　　　無理矢理通っていったんでしょ？」"
+      ],
+      "translated_lines": [
+        "　　　   明明是你硬闯过去的才对吧？」"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "魔理沙「神様を懲らしめて欲しいオーラを出していたじゃんか」"
+      ],
+      "translated_lines": [
+        "魔理沙  「那不是因为你一言一行都像是希望我去惩戒神明吗」"
+      ]
+    },
+    "text-011": {
+      "original_lines": [
+        "にとり「山に入るのなら、それなりの理由が必要だからね。"
+      ],
+      "translated_lines": [
+        "　荷取  「想要进山的话，就必须有与之对应的理由。"
+      ]
+    },
+    "text-012": {
+      "original_lines": [
+        "　　　　手ぶらだったから私が理由を与えてやったのさ」"
+      ],
+      "translated_lines": [
+        "　　　   上次因为你两手空空我才给你找了个理由的」"
+      ]
+    },
+    "text-013": {
+      "original_lines": [
+        "魔理沙「じゃあ良いじゃん。今回も同じ理由で……」"
+      ],
+      "translated_lines": [
+        "魔理沙  「这不就结了。你就用上回那个理由……」"
+      ]
+    },
+    "text-014": {
+      "original_lines": [
+        "にとり「もう理由は無い」"
+      ],
+      "translated_lines": [
+        "　荷取  「这次没理由了」"
+      ]
+    },
+    "text-015": {
+      "original_lines": [
+        "魔理沙「理由が無いって、あの神様は完全には倒していないぜ？」"
+      ],
+      "translated_lines": [
+        "魔理沙  「说什么没理由啊，那个神不是还没完全干趴下么？」"
+      ]
+    },
+    "text-016": {
+      "original_lines": [
+        "にとり「八坂様なら、もう倒す必要はない。"
+      ],
+      "translated_lines": [
+        "　荷取  「八坂大人的话，已经没有打倒的必要了。"
+      ]
+    },
+    "text-017": {
+      "original_lines": [
+        "　　　　我々と和解したの」"
+      ],
+      "translated_lines": [
+        "　　　   她跟我们和解了。」"
+      ]
+    },
+    "text-018": {
+      "original_lines": [
+        "魔理沙「はあ？」"
+      ],
+      "translated_lines": [
+        "魔理沙  「啥？」"
+      ]
+    },
+    "text-019": {
+      "original_lines": [
+        "にとり「あのお方は、妖怪の山に害をなす為にここに来た訳",
+        "　　　　ではないと。むしろ利益をもたらす存在だと判断した」"
+      ],
+      "translated_lines": [
+        "　荷取  「那位大人并非是来为害妖怪之山的，",
+        "　　　   倒不如说她的存在能给我们带来利益。」"
+      ]
+    },
+    "text-020": {
+      "original_lines": [
+        "魔理沙「なんだって？　もう取り込まれたのか？」"
+      ],
+      "translated_lines": [
+        "魔理沙  「你说啥呢？你们已经被驯服了吗？」"
+      ]
+    },
+    "text-021": {
+      "original_lines": [
+        "にとり「元々、妖怪の山は鬼神様の物だった。"
+      ],
+      "translated_lines": [
+        "　荷取  「原本，这座妖怪之山是鬼神大人们所属。"
+      ]
+    },
+    "text-022": {
+      "original_lines": [
+        "　　　　でも鬼が居なくなってから信仰は失われる一方だった」"
+      ],
+      "translated_lines": [
+        "　　　   但是现在鬼不在这里了，于是信仰开始不断流失。」"
+      ]
+    },
+    "text-023": {
+      "original_lines": [
+        "にとり「その結果、世の中がつまらなくなったのよねぇ。"
+      ],
+      "translated_lines": [
+        "　荷取  「其结果就是，这世界变得越来越索然无味。"
+      ]
+    },
+    "text-024": {
+      "original_lines": [
+        "　　　　そこで、新しい神様を歓迎する事になった。"
+      ],
+      "translated_lines": [
+        "　　　   所以说，我们对新来的神明还是很欢迎的。"
+      ]
+    },
+    "text-025": {
+      "original_lines": [
+        "　　　　毎日が神様と宴会で楽しいわよ？」"
+      ],
+      "translated_lines": [
+        "　　　   每天跟神明开宴会很有趣的哟！」"
+      ]
+    },
+    "text-026": {
+      "original_lines": [
+        "魔理沙「宴会って……。それは信仰なのか？」"
+      ],
+      "translated_lines": [
+        "魔理沙  「宴会啥的……那种东西就是信仰吗？」"
+      ]
+    },
+    "text-027": {
+      "original_lines": [
+        "にとり「親交よ。信仰と親交は全く同じ物。今夜も宴会よ」"
+      ],
+      "translated_lines": [
+        "　荷取  「交密啦。信仰与交密其实是一样的。今晚也要开宴会哦。」"
+      ]
+    },
+    "text-028": {
+      "original_lines": [
+        "　　妖怪の山では神様と妖怪達の親交は上手くいっているようだ。"
+      ],
+      "translated_lines": [
+        "　　在妖怪山上居住的神明似乎和妖怪们建立了良好的关系。"
+      ]
+    },
+    "text-029": {
+      "original_lines": [
+        "　　魔理沙は、何か邪魔者扱いされた気がして、少し寂しかった。"
+      ],
+      "translated_lines": [
+        "　　魔理沙感觉自己就像是个滋事者，稍稍觉得有些落寞。"
+      ]
+    },
+    "text-030": {
+      "original_lines": [
+        "　　しかし、麓では人間と妖怪達は上手く親交を結んでいる様に",
+        "　　思えた。"
+      ],
+      "translated_lines": [
+        "　　但是，她又想到山下的人类和妖怪的关系也十分要好的",
+        "　　样子。"
+      ]
+    },
+    "text-031": {
+      "original_lines": [
+        "　　それは即ち、人間は妖怪を信仰しているのだろうか？"
+      ],
+      "translated_lines": [
+        "　　这难道意味着，人类信仰着妖怪？"
+      ]
+    },
+    "text-032": {
+      "original_lines": [
+        "　　魔理沙は神社に戻り、妖怪達を集めて宴会を企画した。"
+      ],
+      "translated_lines": [
+        "　　魔理沙回到了神社，把妖怪集合起来开始准备宴会。"
+      ]
+    },
+    "text-033": {
+      "original_lines": [
+        "　"
+      ],
+      "translated_lines": [
+        "　　"
+      ]
+    },
+    "text-034": {
+      "original_lines": [
+        "　　Ending　No.04　　山の妖怪は自分勝手な奴ばかり"
+      ],
+      "translated_lines": [
+        "　　Ending No.04 山上的妖怪都是些自说自话的家伙"
+      ]
+    },
+    "text-035": {
+      "original_lines": [
+        "　　　　　オールクリアおめでとう！　流石だね！"
+      ],
+      "translated_lines": [
+        "　　　   　恭喜你通关成功！干得漂亮！"
+      ]
+    }
+  }
+}

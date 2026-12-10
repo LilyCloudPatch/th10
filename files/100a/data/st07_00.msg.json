@@ -1,0 +1,411 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th10_100a",
+  "resource": "data/st07_00.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "あら、もしかしてこの先に進むつもり？"
+      ],
+      "translated_lines": [
+        "哎呀，莫非你还要继续前行？"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "駄目よ",
+        "永遠に眠り続ける私の友人が居るんだから"
+      ],
+      "translated_lines": [
+        "不行哦",
+        "因为我的一个永眠之中的朋友在这里呢"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "神奈子が言ってた友達って……"
+      ],
+      "translated_lines": [
+        "神奈子说的那个朋友……"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "やっぱり神様なんだろうなぁ"
+      ],
+      "translated_lines": [
+        "果然也是一个神明吧"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "誰が友達ですって？"
+      ],
+      "translated_lines": [
+        "谁和她是朋友啊？"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "私の神社を勝手に幻想郷に",
+        "送り込んでおいて"
+      ],
+      "translated_lines": [
+        "自说自话的就把我的神社",
+        "搬进了幻想乡"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "よくもまぁ、いけしゃあしゃあと",
+        "そんな事言えたもんだ"
+      ],
+      "translated_lines": [
+        "事到如今竟然还这般",
+        "不负责任地胡言乱语"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "あんな女、敵よ敵"
+      ],
+      "translated_lines": [
+        "那女的，是敌人啊敌人"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "この神社は神奈子の神社じゃないの？"
+      ],
+      "translated_lines": [
+        "这神社不是神奈子的吗？"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "あーうー",
+        "まあ、私の神社だったんだけどねぇ"
+      ],
+      "translated_lines": [
+        "啊—呜—",
+        "本来是我的神社没错啦。"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "だった？"
+      ],
+      "translated_lines": [
+        "本来？"
+      ]
+    },
+    "text-011": {
+      "original_lines": [
+        "昔、神奈子に敗れてからはあいつの神社ね",
+        "仕方がない"
+      ],
+      "translated_lines": [
+        "自从过去败给神奈子后就成了她的神社，",
+        "没有办法啊。"
+      ]
+    },
+    "text-012": {
+      "original_lines": [
+        "でもまあ、神社は自由にさせてくれるし",
+        "私への信仰も増えたし"
+      ],
+      "translated_lines": [
+        "但是啊，她允许我在神社随意去留",
+        "我得到的信仰也在增加"
+      ]
+    },
+    "text-013": {
+      "original_lines": [
+        "まあ、感謝はして無くもないけど"
+      ],
+      "translated_lines": [
+        "哎呀，对她也不能说没有感谢之情。"
+      ]
+    },
+    "text-014": {
+      "original_lines": [
+        "それより何よ",
+        "貴方は麓の巫女でしょ？"
+      ],
+      "translated_lines": [
+        "比起这个，我说啊",
+        "你是山下的巫女没错吧？"
+      ]
+    },
+    "text-015": {
+      "original_lines": [
+        "いやまあ、この神社の秘密を探りに来ただけ",
+        "なんだけどね"
+      ],
+      "translated_lines": [
+        "啊不，你瞧，我只是来探一下。",
+        "这个神社有什么秘密而已"
+      ]
+    },
+    "text-016": {
+      "original_lines": [
+        "何だかんだ言って二人とも仲良さそうだし",
+        "ま、帰ろうかな？"
+      ],
+      "translated_lines": [
+        "这么说来你们两个的关系还是很不错的",
+        "那，我该回去了吧？"
+      ]
+    },
+    "text-017": {
+      "original_lines": [
+        "何言ってるのよ",
+        "早苗とも神奈子とも遊んだんでしょ？"
+      ],
+      "translated_lines": [
+        "你说什么啊",
+        "明明都和早苗神奈子她们玩过了吧？"
+      ]
+    },
+    "text-018": {
+      "original_lines": [
+        "私だけ無視して巫女が務まるとでも",
+        "思ってるの？"
+      ],
+      "translated_lines": [
+        "只无视我一个",
+        "你觉得这也是一名巫女做得出的吗？"
+      ]
+    },
+    "text-019": {
+      "original_lines": [
+        "思ってますが"
+      ],
+      "translated_lines": [
+        "是这么觉得"
+      ]
+    },
+    "text-020": {
+      "original_lines": [
+        "もー！　巫女なら知っておきなさい！"
+      ],
+      "translated_lines": [
+        "真是的！是巫女的话就听好了！"
+      ]
+    },
+    "text-021": {
+      "original_lines": [
+        "「お祭り」は別名「神遊び」と言って",
+        "神様が人間と遊ぶ事なの！"
+      ],
+      "translated_lines": [
+        "「祭典」别名是「歌舞奉神」",
+        "也就是神和人类一起玩！"
+      ]
+    },
+    "text-022": {
+      "original_lines": [
+        "もしかして、前に早苗や神奈子と",
+        "戦ったりしたのって……"
+      ],
+      "translated_lines": [
+        "难道说，之前跟早苗和神奈子",
+        "她们的战斗也是……"
+      ]
+    },
+    "text-023": {
+      "original_lines": [
+        "そう、ただの神遊び、つまりお祭り",
+        "今日は私の弾幕お祭りの番よ！"
+      ],
+      "translated_lines": [
+        "正确，那正是歌舞奉神，也就是祭典",
+        "这回轮到我主办的弹幕祭典啦！"
+      ]
+    },
+    "text-024": {
+      "original_lines": [
+        "あはははは。天晴れだわ",
+        "一王国を築いたこの私が、人間に負けるとは"
+      ],
+      "translated_lines": [
+        "啊哈哈哈哈。干得漂亮",
+        "一建立了一个国家的我，竟然会输给人类"
+      ]
+    },
+    "text-025": {
+      "original_lines": [
+        "何がお祭りなのかしら",
+        "ただの弾幕じゃないの"
+      ],
+      "translated_lines": [
+        "这算哪门子的祭典呐",
+        "都是弹幕不是吗"
+      ]
+    },
+    "text-026": {
+      "original_lines": [
+        "だから、お祭りとは神様が遊ぶ事",
+        "日常感覚を離れた晴れの日の事よ"
+      ],
+      "translated_lines": [
+        "所以嘛，祭典就是和神一起玩，",
+        "是有别于日常的神圣日子的仪式哦"
+      ]
+    },
+    "text-027": {
+      "original_lines": [
+        "ふーん",
+        "割と弾幕は日常感覚だけどね"
+      ],
+      "translated_lines": [
+        "呃—",
+        "我倒觉得弹幕就很有日常气息了。"
+      ]
+    },
+    "text-028": {
+      "original_lines": [
+        "これだけ強い人間が居るのなら",
+        "幻想郷に住むのも悪くはないわね"
+      ],
+      "translated_lines": [
+        "既然存在这么强的人",
+        "看来在幻想乡的生活也会很不赖呢"
+      ]
+    },
+    "text-029": {
+      "original_lines": [
+        "あら私、余計な事したかしら？"
+      ],
+      "translated_lines": [
+        "哎呀，难道我又做了多余的事？"
+      ]
+    },
+    "text-030": {
+      "original_lines": [
+        "もう住み込む事に決めたから"
+      ],
+      "translated_lines": [
+        "住这里的事就这么定了"
+      ]
+    },
+    "text-031": {
+      "original_lines": [
+        "そうだ、貴方の神社でも",
+        "お祭りを始めればいいんじゃないの？"
+      ],
+      "translated_lines": [
+        "对了，在你的神社",
+        "也差不多可以举办个祭典了吧？"
+      ]
+    },
+    "text-032": {
+      "original_lines": [
+        "そうすればきっと人間も集まるよ"
+      ],
+      "translated_lines": [
+        "那样的话一定会人气满满啦"
+      ]
+    },
+    "text-033": {
+      "original_lines": [
+        "弾幕祭り？",
+        "集まるかなぁ"
+      ],
+      "translated_lines": [
+        "弹幕祭典？",
+        "会有人来吗"
+      ]
+    },
+    "text-034": {
+      "original_lines": [
+        "集まるってば",
+        "日にち決めて例大祭とかやれば良いのよ"
+      ],
+      "translated_lines": [
+        "一定会的啦",
+        "选在某天举行例大祭什么的不就行了"
+      ]
+    },
+    "text-035": {
+      "original_lines": [
+        "まあ良いけどね"
+      ],
+      "translated_lines": [
+        "嗯，也不是不行"
+      ]
+    },
+    "text-036": {
+      "original_lines": [
+        "この神社の秘密が少し判ったから",
+        "今日はもう帰るわよ？"
+      ],
+      "translated_lines": [
+        "这个神社的秘密也多少弄明白些了",
+        "我今天就回家了哦？"
+      ]
+    },
+    "text-037": {
+      "original_lines": [
+        "貴方の神社の参拝客が増えなかったり",
+        "神奈子が変な事をしていたら"
+      ],
+      "translated_lines": [
+        "如果你的神社没人参拜",
+        "或者神奈子又干乱七八糟的事的话"
+      ]
+    },
+    "text-038": {
+      "original_lines": [
+        "私に相談してね"
+      ],
+      "translated_lines": [
+        "就来找我告状吧"
+      ]
+    },
+    "text-039": {
+      "original_lines": [
+        "はいはい"
+      ],
+      "translated_lines": [
+        "好啦好啦"
+      ]
+    },
+    "text-040": {
+      "original_lines": [
+        "神奈子が持っている神徳も信仰心も",
+        "殆どが、私の力なんだから"
+      ],
+      "translated_lines": [
+        "毕竟神奈子所依仗的神德和信仰心",
+        "基本都是源于我的力量"
+      ]
+    },
+    "text-041": {
+      "original_lines": [
+        "今なんと？"
+      ],
+      "translated_lines": [
+        "你说什么？"
+      ]
+    },
+    "text-042": {
+      "original_lines": [
+        "私は実務。神奈子は営業",
+        "ま、そんな所かしら？"
+      ],
+      "translated_lines": [
+        "我是制品部。神奈子是销售部",
+        "大体上就是这么回事吧？"
+      ]
+    },
+    "text-043": {
+      "original_lines": [
+        "神様の世界も世知辛いのねぇ……"
+      ],
+      "translated_lines": [
+        "神的世界也是处事艰难呢……"
+      ]
+    }
+  }
+}

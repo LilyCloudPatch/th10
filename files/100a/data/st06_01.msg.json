@@ -1,0 +1,209 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th10_100a",
+  "resource": "data/st06_01.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "山の上にこんな大きな湖とはな……"
+      ],
+      "translated_lines": [
+        "山上竟然有这么大的湖啊……"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "出てきな",
+        "空気の読めない神様よ"
+      ],
+      "translated_lines": [
+        "快出来吧",
+        "不识时务的神明哟"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "我を呼ぶのは何処の人ぞ"
+      ],
+      "translated_lines": [
+        "何人在呼唤我？"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "お前か？　山を我が物にしようとしたり",
+        "麓の神社を乗っ取ろうとしている神様は"
+      ],
+      "translated_lines": [
+        "就是你吗？霸山占林又妄图",
+        "侵占山下的神社的神"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "懲らしめに来たぜ"
+      ],
+      "translated_lines": [
+        "我是来惩治你的"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "……"
+      ],
+      "translated_lines": [
+        "……"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "へぇ、面白いわね",
+        "幻想郷には変わった人間も居るのね"
+      ],
+      "translated_lines": [
+        "嘿，还真有意思",
+        "幻想乡里还住着这样的怪人啊"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "そんな訳で、山に居座るには天狗や河童達",
+        "とも仲良くしてやってくれないと――"
+      ],
+      "translated_lines": [
+        "因此，如果不先和天狗河童",
+        "什么的处好关系"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "誰かが困るんだ！",
+        "きっと"
+      ],
+      "translated_lines": [
+        "有的人的日子会很不好过的！",
+        "我敢肯定"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "山は私自身であり",
+        "山は私への信仰の対象です"
+      ],
+      "translated_lines": [
+        "吾即为山",
+        "敬山之人便是吾之信众"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "幻想郷にはめぼしい山がここしか無かった",
+        "のですから"
+      ],
+      "translated_lines": [
+        "在幻想乡值得我施以神宠的山",
+        "只有这一座"
+      ]
+    },
+    "text-011": {
+      "original_lines": [
+        "この山に住んでいる者が私を信仰しないの",
+        "なら仕方がありません"
+      ],
+      "translated_lines": [
+        "如果住在这山里的居民不肯信仰我的话",
+        "那就没有办法了"
+      ]
+    },
+    "text-012": {
+      "original_lines": [
+        "お、幻想郷から立ち退く気か？"
+      ],
+      "translated_lines": [
+        "哦，那就离开幻想乡吗？"
+      ]
+    },
+    "text-013": {
+      "original_lines": [
+        "神の信仰に邪魔する者は",
+        "一つ一つ排除しなければいけません"
+      ],
+      "translated_lines": [
+        "那就只好把妨碍我收集信仰的家伙",
+        "一个个地连根拔起"
+      ]
+    },
+    "text-014": {
+      "original_lines": [
+        "そこまでして信仰に拘るのは",
+        "何故なんだ？"
+      ],
+      "translated_lines": [
+        "你这样拘泥于信仰",
+        "又是何必呢？"
+      ]
+    },
+    "text-015": {
+      "original_lines": [
+        "今の幻想郷に神様なんて必要ないぜ"
+      ],
+      "translated_lines": [
+        "如今的幻想乡根本不需要神明"
+      ]
+    },
+    "text-016": {
+      "original_lines": [
+        "信仰が失われると、幻想郷は混沌と",
+        "し始めるでしょう"
+      ],
+      "translated_lines": [
+        "如果失去了信仰，幻想乡将渐渐",
+        "被混沌所支配"
+      ]
+    },
+    "text-017": {
+      "original_lines": [
+        "信仰の意味は、信仰していない人には",
+        "判らない"
+      ],
+      "translated_lines": [
+        "对于没有信仰的人来说，永远不会明白",
+        "信仰的意义"
+      ]
+    },
+    "text-018": {
+      "original_lines": [
+        "神社なら毎日の様に行ってるがな"
+      ],
+      "translated_lines": [
+        "神社的话我倒是天天去"
+      ]
+    },
+    "text-019": {
+      "original_lines": [
+        "信仰が失われた神社はただの小屋"
+      ],
+      "translated_lines": [
+        "失去信仰的神社也不过就是间小屋"
+      ]
+    },
+    "text-020": {
+      "original_lines": [
+        "貴方は毎日の様に小屋に通っているだけ",
+        "貴方は一度――"
+      ],
+      "translated_lines": [
+        "念在你每天往一间小屋跑的份上",
+        "就让你领略一次——"
+      ]
+    },
+    "text-021": {
+      "original_lines": [
+        "神の荒ぶる御魂を味わうと良い！"
+      ],
+      "translated_lines": [
+        "这摧枯拉朽的灵天神怒！"
+      ]
+    }
+  }
+}

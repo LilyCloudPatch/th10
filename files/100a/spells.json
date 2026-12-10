@@ -1,0 +1,599 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th10_100a",
+  "resource": "lilypatch/th10/spells",
+  "entries": {
+    "spell-000": {
+      "original_lines": [
+        "葉符「狂いの落葉」"
+      ],
+      "translated_lines": [
+        "叶符「纷乱的落叶」"
+      ]
+    },
+    "spell-002": {
+      "original_lines": [
+        "秋符「オータムスカイ」"
+      ],
+      "translated_lines": [
+        "秋符「Autumn Sky」(秋季的天空)"
+      ]
+    },
+    "spell-004": {
+      "original_lines": [
+        "秋符「秋の空と乙女の心」"
+      ],
+      "translated_lines": [
+        "秋符「无常秋日与少女的心」"
+      ]
+    },
+    "spell-006": {
+      "original_lines": [
+        "豊符「オヲトシハーベスター」"
+      ],
+      "translated_lines": [
+        "丰符「Otoshi Harvester」(大年收获者)"
+      ]
+    },
+    "spell-008": {
+      "original_lines": [
+        "豊作「穀物神の約束」"
+      ],
+      "translated_lines": [
+        "丰收「谷物神的允诺」"
+      ]
+    },
+    "spell-010": {
+      "original_lines": [
+        "厄符「バッドフォーチュン」"
+      ],
+      "translated_lines": [
+        "厄符「Bad Fortune」(厄运)"
+      ]
+    },
+    "spell-012": {
+      "original_lines": [
+        "厄符「厄神様のバイオリズム」"
+      ],
+      "translated_lines": [
+        "厄符「厄神大人的生理节律」"
+      ]
+    },
+    "spell-014": {
+      "original_lines": [
+        "疵符「ブロークンアミュレット」"
+      ],
+      "translated_lines": [
+        "疵符「Broken Amulet」(破裂的护符)"
+      ]
+    },
+    "spell-016": {
+      "original_lines": [
+        "疵痕「壊されたお守り」"
+      ],
+      "translated_lines": [
+        "疵痕「损坏的护符」"
+      ]
+    },
+    "spell-018": {
+      "original_lines": [
+        "悪霊「ミスフォーチュンズホイール」"
+      ],
+      "translated_lines": [
+        "恶灵「Misfortune's Wheel」(厄运之轮)"
+      ]
+    },
+    "spell-020": {
+      "original_lines": [
+        "悲運「大鐘婆の火」"
+      ],
+      "translated_lines": [
+        "悲运「大钟婆之火」"
+      ]
+    },
+    "spell-022": {
+      "original_lines": [
+        "創符「ペインフロー」"
+      ],
+      "translated_lines": [
+        "创符「Pain Flow」(痛苦之流)"
+      ]
+    },
+    "spell-024": {
+      "original_lines": [
+        "創符「流刑人形」"
+      ],
+      "translated_lines": [
+        "创符「流放人偶」"
+      ]
+    },
+    "spell-026": {
+      "original_lines": [
+        "光学「オプティカルカモフラージュ」"
+      ],
+      "translated_lines": [
+        "光学「Optical Camouflage」(光学迷彩)"
+      ]
+    },
+    "spell-028": {
+      "original_lines": [
+        "光学「ハイドロカモフラージュ」"
+      ],
+      "translated_lines": [
+        "光学「Hydro-Camouflage」(水迷彩)"
+      ]
+    },
+    "spell-030": {
+      "original_lines": [
+        "洪水「ウーズフラッディング」"
+      ],
+      "translated_lines": [
+        "洪水「Ooze Flooding」(泥浆泛滥)"
+      ]
+    },
+    "spell-032": {
+      "original_lines": [
+        "洪水「デリューヴィアルメア」"
+      ],
+      "translated_lines": [
+        "洪水「Diluvial Mare」(冲积梦魇)"
+      ]
+    },
+    "spell-033": {
+      "original_lines": [
+        "漂溺「光り輝く水底のトラウマ」"
+      ],
+      "translated_lines": [
+        "漂溺「粼粼水底之心伤」"
+      ]
+    },
+    "spell-034": {
+      "original_lines": [
+        "水符「河童のポロロッカ」"
+      ],
+      "translated_lines": [
+        "水符「河童之河口浪潮」"
+      ]
+    },
+    "spell-036": {
+      "original_lines": [
+        "水符「河童のフラッシュフラッド」"
+      ],
+      "translated_lines": [
+        "水符「河童之山洪暴发」"
+      ]
+    },
+    "spell-037": {
+      "original_lines": [
+        "水符「河童の幻想大瀑布」"
+      ],
+      "translated_lines": [
+        "水符「河童之幻想大瀑布」"
+      ]
+    },
+    "spell-038": {
+      "original_lines": [
+        "河童「お化けキューカンバー」"
+      ],
+      "translated_lines": [
+        "河童「妖怪黄瓜」"
+      ]
+    },
+    "spell-040": {
+      "original_lines": [
+        "河童「のびーるアーム」"
+      ],
+      "translated_lines": [
+        "河童「延展手臂」"
+      ]
+    },
+    "spell-041": {
+      "original_lines": [
+        "河童「スピン・ザ・セファリックプレート」"
+      ],
+      "translated_lines": [
+        "河童「Spin the Cephalic Plate」(回转顶板)"
+      ]
+    },
+    "spell-042": {
+      "original_lines": [
+        "岐符「天の八衢」"
+      ],
+      "translated_lines": [
+        "岐符「天之八衢」"
+      ]
+    },
+    "spell-044": {
+      "original_lines": [
+        "岐符「サルタクロス」"
+      ],
+      "translated_lines": [
+        "岐符「Saruta Cross」(猿田彦神之岔路)"
+      ]
+    },
+    "spell-046": {
+      "original_lines": [
+        "風神「風神木の葉隠れ」"
+      ],
+      "translated_lines": [
+        "风神「风神木叶隐身术」"
+      ]
+    },
+    "spell-048": {
+      "original_lines": [
+        "風神「天狗颪」"
+      ],
+      "translated_lines": [
+        "风神「天狗颪」"
+      ]
+    },
+    "spell-049": {
+      "original_lines": [
+        "風神「二百十日」"
+      ],
+      "translated_lines": [
+        "风神「二百十日」"
+      ]
+    },
+    "spell-050": {
+      "original_lines": [
+        "「幻想風靡」"
+      ],
+      "translated_lines": [
+        "「幻想风靡」"
+      ]
+    },
+    "spell-051": {
+      "original_lines": [
+        "「幻想風靡」"
+      ],
+      "translated_lines": [
+        "「幻想风靡」"
+      ]
+    },
+    "spell-052": {
+      "original_lines": [
+        "「無双風神」"
+      ],
+      "translated_lines": [
+        "「无双风神」"
+      ]
+    },
+    "spell-053": {
+      "original_lines": [
+        "塞符「山神渡御」"
+      ],
+      "translated_lines": [
+        "塞符「山神渡御」"
+      ]
+    },
+    "spell-055": {
+      "original_lines": [
+        "塞符「天孫降臨」"
+      ],
+      "translated_lines": [
+        "塞符「天孙降临」"
+      ]
+    },
+    "spell-056": {
+      "original_lines": [
+        "塞符「天上天下の照國」"
+      ],
+      "translated_lines": [
+        "塞符「天上天下的照国」"
+      ]
+    },
+    "spell-057": {
+      "original_lines": [
+        "秘術「グレイソーマタージ」"
+      ],
+      "translated_lines": [
+        "秘术「Gray Thaumaturgy」(灰色奇术)"
+      ]
+    },
+    "spell-059": {
+      "original_lines": [
+        "秘術「忘却の祭儀」"
+      ],
+      "translated_lines": [
+        "秘术「遗忘之祭仪」"
+      ]
+    },
+    "spell-060": {
+      "original_lines": [
+        "秘術「一子相伝の弾幕」"
+      ],
+      "translated_lines": [
+        "秘术「一脉单传之弹幕」"
+      ]
+    },
+    "spell-061": {
+      "original_lines": [
+        "奇跡「白昼の客星」"
+      ],
+      "translated_lines": [
+        "奇迹「白昼的客星」"
+      ]
+    },
+    "spell-063": {
+      "original_lines": [
+        "奇跡「客星の明るい夜」"
+      ],
+      "translated_lines": [
+        "奇迹「客星璀璨之夜」"
+      ]
+    },
+    "spell-064": {
+      "original_lines": [
+        "奇跡「客星の明るすぎる夜」"
+      ],
+      "translated_lines": [
+        "奇迹「客星辉煌之夜」"
+      ]
+    },
+    "spell-065": {
+      "original_lines": [
+        "開海「海が割れる日」"
+      ],
+      "translated_lines": [
+        "开海「海水分开之日」"
+      ]
+    },
+    "spell-067": {
+      "original_lines": [
+        "開海「モーゼの奇跡」"
+      ],
+      "translated_lines": [
+        "开海「摩西之奇迹」"
+      ]
+    },
+    "spell-068": {
+      "original_lines": [
+        "開海「モーゼの奇跡」"
+      ],
+      "translated_lines": [
+        "开海「摩西之奇迹」"
+      ]
+    },
+    "spell-069": {
+      "original_lines": [
+        "準備「神風を喚ぶ星の儀式」"
+      ],
+      "translated_lines": [
+        "准备「呼唤神风的星之仪式」"
+      ]
+    },
+    "spell-071": {
+      "original_lines": [
+        "準備「サモンタケミナカタ」"
+      ],
+      "translated_lines": [
+        "准备「召请建御名方神」"
+      ]
+    },
+    "spell-073": {
+      "original_lines": [
+        "奇跡「神の風」"
+      ],
+      "translated_lines": [
+        "奇迹「神之风」"
+      ]
+    },
+    "spell-075": {
+      "original_lines": [
+        "大奇跡「八坂の神風」"
+      ],
+      "translated_lines": [
+        "大奇迹「八坂之神风」"
+      ]
+    },
+    "spell-077": {
+      "original_lines": [
+        "神祭「エクスパンデッド・オンバシラ」"
+      ],
+      "translated_lines": [
+        "神祭「Expanded Onbashira」(扩大御柱)"
+      ]
+    },
+    "spell-079": {
+      "original_lines": [
+        "奇祭「目処梃子乱舞」"
+      ],
+      "translated_lines": [
+        "奇祭「目处梃子乱舞」"
+      ]
+    },
+    "spell-080": {
+      "original_lines": [
+        "奇祭「目処梃子乱舞」"
+      ],
+      "translated_lines": [
+        "奇祭「目处梃子乱舞」"
+      ]
+    },
+    "spell-081": {
+      "original_lines": [
+        "筒粥「神の粥」"
+      ],
+      "translated_lines": [
+        "筒粥「神之粥」"
+      ]
+    },
+    "spell-083": {
+      "original_lines": [
+        "忘穀「アンリメンバードクロップ」"
+      ],
+      "translated_lines": [
+        "忘谷「Unremembered Crop」(遗忘之谷)"
+      ]
+    },
+    "spell-084": {
+      "original_lines": [
+        "神穀「ディバイニングクロップ」"
+      ],
+      "translated_lines": [
+        "神谷「Divining Crop」(神灵之谷)"
+      ]
+    },
+    "spell-085": {
+      "original_lines": [
+        "贄符「御射山御狩神事」"
+      ],
+      "translated_lines": [
+        "贽符「御射山御狩神事」"
+      ]
+    },
+    "spell-087": {
+      "original_lines": [
+        "神秘「葛井の清水」"
+      ],
+      "translated_lines": [
+        "神秘「葛井之清水」"
+      ]
+    },
+    "spell-088": {
+      "original_lines": [
+        "神秘「ヤマトトーラス」"
+      ],
+      "translated_lines": [
+        "神秘「Yamato Torus」(大和环面)"
+      ]
+    },
+    "spell-089": {
+      "original_lines": [
+        "天流「お天水の奇跡」"
+      ],
+      "translated_lines": [
+        "天流「天水奇迹」"
+      ]
+    },
+    "spell-091": {
+      "original_lines": [
+        "天竜「雨の源泉」"
+      ],
+      "translated_lines": [
+        "天龙「雨之源泉」"
+      ]
+    },
+    "spell-093": {
+      "original_lines": [
+        "「マウンテン・オブ・フェイス」"
+      ],
+      "translated_lines": [
+        "「Mountain of Faith」(信仰之山)"
+      ]
+    },
+    "spell-095": {
+      "original_lines": [
+        "「風神様の神徳」"
+      ],
+      "translated_lines": [
+        "「风神之神德」"
+      ]
+    },
+    "spell-097": {
+      "original_lines": [
+        "神符「水眼の如き美しき源泉」"
+      ],
+      "translated_lines": [
+        "神符「如水眼之美丽源泉」"
+      ]
+    },
+    "spell-098": {
+      "original_lines": [
+        "神符「杉で結ぶ古き縁」"
+      ],
+      "translated_lines": [
+        "神符「结于杉木之古缘」"
+      ]
+    },
+    "spell-099": {
+      "original_lines": [
+        "神符「神が歩かれた御神渡り」"
+      ],
+      "translated_lines": [
+        "神符「神所踏足之御神渡」"
+      ]
+    },
+    "spell-100": {
+      "original_lines": [
+        "開宴「二拝二拍一拝」"
+      ],
+      "translated_lines": [
+        "开宴「二拜二拍一拜」"
+      ]
+    },
+    "spell-101": {
+      "original_lines": [
+        "土着神「手長足長さま」"
+      ],
+      "translated_lines": [
+        "土著神「手长足长大人」"
+      ]
+    },
+    "spell-102": {
+      "original_lines": [
+        "神具「洩矢の鉄の輪」"
+      ],
+      "translated_lines": [
+        "神具「洩矢的铁轮」"
+      ]
+    },
+    "spell-103": {
+      "original_lines": [
+        "源符「厭い川の翡翠」"
+      ],
+      "translated_lines": [
+        "源符「厌川的翡翠」"
+      ]
+    },
+    "spell-104": {
+      "original_lines": [
+        "蛙狩「蛙は口ゆえ蛇に呑まるる」"
+      ],
+      "translated_lines": [
+        "蛙狩「蛙以口鸣，方致蛇祸」"
+      ]
+    },
+    "spell-105": {
+      "original_lines": [
+        "土着神「七つの石と七つの木」"
+      ],
+      "translated_lines": [
+        "土著神「七石七木」"
+      ]
+    },
+    "spell-106": {
+      "original_lines": [
+        "土着神「ケロちゃん風雨に負けず」"
+      ],
+      "translated_lines": [
+        "土著神「小小青蛙不输风雨」"
+      ]
+    },
+    "spell-107": {
+      "original_lines": [
+        "土着神「宝永四年の赤蛙」"
+      ],
+      "translated_lines": [
+        "土著神「宝永四年的赤蛙」"
+      ]
+    },
+    "spell-108": {
+      "original_lines": [
+        "「諏訪大戦　～ 土着神話 vs 中央神話」"
+      ],
+      "translated_lines": [
+        "「诹访大战 ～ 土著神话 vs 中央神话」"
+      ]
+    },
+    "spell-109": {
+      "original_lines": [
+        "祟符「ミシャグジさま」"
+      ],
+      "translated_lines": [
+        "祟符「御社宫司大人」"
+      ]
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th10_100a",
+  "resource": "lilypatch/th10/hardcoded",
+  "entries": {
+    "music-locked-1": {
+      "original_lines": [
+        "　　＊＊選択した曲はまだゲーム中で再生されていません＊＊"
+      ],
+      "translated_lines": [
+        "　　　　 ＊＊选择的音乐尚未在游戏进行的过程中播放过＊＊"
+      ]
+    },
+    "music-locked-2": {
+      "original_lines": [
+        "　　　　曲のコメントがネタバレになる恐れがあります。"
+      ],
+      "translated_lines": [
+        "　　　　　　　　　 音乐的评论可能会造成剧透，"
+      ]
+    },
+    "music-locked-3": {
+      "original_lines": [
+        "　　　　　　　　　それでも再生しますか？"
+      ],
+      "translated_lines": [
+        "　　　　　　　　　　　即使那样也要播放吗？"
+      ]
+    },
+    "music-locked-4": {
+      "original_lines": [
+        "　　　再生したい方はもう一度決定ボタンを押してください"
+      ],
+      "translated_lines": [
+        "　　　　　　　　　若要播放，请再次按下决定键。"
+      ]
+    },
+    "music-locked-5": {
+      "original_lines": [
+        "　　　再生したくない方は、カーソルを移動してください"
+      ],
+      "translated_lines": [
+        "　　　　　　　　　　若不要播放，请移动光标。"
+      ]
+    },
+    "startup-dialog-title": {
+      "original_lines": [
+        "東方風神録"
+      ],
+      "translated_lines": [
+        "东方风神录"
+      ]
+    },
+    "startup-dialog-fullscreen": {
+      "original_lines": [
+        "フルスクリーン"
+      ],
+      "translated_lines": [
+        "全屏"
+      ]
+    },
+    "startup-dialog-window": {
+      "original_lines": [
+        "ウィンドウ"
+      ],
+      "translated_lines": [
+        "窗口模式"
+      ]
+    },
+    "startup-dialog-mode-label": {
+      "original_lines": [
+        "ウィンドウモードを選択してください"
+      ],
+      "translated_lines": [
+        "请选择窗口模式："
+      ]
+    },
+    "startup-dialog-ask": {
+      "original_lines": [
+        "起動時に毎回聞く"
+      ],
+      "translated_lines": [
+        "每次启动时询问"
+      ]
+    },
+    "window-title-prefix": {
+      "original_lines": [
+        "東方風神録　～ Mountain of Faith"
+      ],
+      "translated_lines": [
+        "东方风神录　～ Mountain of Faith"
+      ]
+    }
+  }
+}

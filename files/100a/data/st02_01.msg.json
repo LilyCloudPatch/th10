@@ -1,0 +1,163 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th10_100a",
+  "resource": "data/st02_01.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "こうやって闘いながら進むと",
+        "山は遠いんだな"
+      ],
+      "translated_lines": [
+        "一直这样边打边走",
+        "基本缩短不了与山的距离啊"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "山に辿り着く前に円周率を暗唱出来そうだ"
+      ],
+      "translated_lines": [
+        "在抵达山那里前没准还能背背圆周率呐"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "あらあらまだ居たの？"
+      ],
+      "translated_lines": [
+        "哎呀哎呀你还在这啊？"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "産医師異国に向こう……",
+        "……御社に蟲さんざん"
+      ],
+      "translated_lines": [
+        "产科医生去国外……",
+        "……神社遍地虫子爬"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "何の呪文よ"
+      ],
+      "translated_lines": [
+        "在念啥咒语呢"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "誰だ？",
+        "見ない顔だな"
+      ],
+      "translated_lines": [
+        "你谁？",
+        "我和你不熟啊"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "さっきも会ったけど",
+        "私はここで厄を集めているの"
+      ],
+      "translated_lines": [
+        "刚才都见过一面了",
+        "我正在这里收集厄运"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "それはえんがちょだな"
+      ],
+      "translated_lines": [
+        "切断厄运的意思对吧"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "えんがちょの向こう側に私が居るから",
+        "人間は平和に暮らせるのよ"
+      ],
+      "translated_lines": [
+        "因为我将厄运的流动禁锢于我身边",
+        "人们才能生活得太平安逸"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "山は人間の立ち入る所じゃない"
+      ],
+      "translated_lines": [
+        "山里可不是人类该去的地方啊"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "これから盛大に盛り上がってくる所だぜ",
+        "邪魔するな"
+      ],
+      "translated_lines": [
+        "从今以后山里就要变得热闹非凡了",
+        "别挡我的路啊"
+      ]
+    },
+    "text-011": {
+      "original_lines": [
+        "あらゆる厄災が降りかかるわよ",
+        "人間を守る為にも行かせるものか！"
+      ],
+      "translated_lines": [
+        "全部的灾厄会降临的啊",
+        "为了保护人类我决不许你再往前走！"
+      ]
+    },
+    "text-012": {
+      "original_lines": [
+        "うーん"
+      ],
+      "translated_lines": [
+        "呣——"
+      ]
+    },
+    "text-013": {
+      "original_lines": [
+        "……御社に蟲さんざん……",
+        "この続き、何だっけ？"
+      ],
+      "translated_lines": [
+        "……神社遍地虫子爬……",
+        "接下来，是啥来着？"
+      ]
+    },
+    "text-014": {
+      "original_lines": [
+        "何言ってるのか判らないわよ",
+        "山に行きたいってあんた本当に人間なの？"
+      ],
+      "translated_lines": [
+        "根本搞不懂你说的是什么啦",
+        "竟然想上山，你真的是人类吗？"
+      ]
+    },
+    "text-015": {
+      "original_lines": [
+        "神社が蟲だらけになって……",
+        "ま、そうやって円周率を憶えるのが人間だ"
+      ],
+      "translated_lines": [
+        "神社遍地虫子爬啥的……",
+        "用这种方式背圆周率是人类才会干的事情"
+      ]
+    },
+    "text-016": {
+      "original_lines": [
+        "故に人間だぜ"
+      ],
+      "translated_lines": [
+        "所以我是人类"
+      ]
+    }
+  }
+}

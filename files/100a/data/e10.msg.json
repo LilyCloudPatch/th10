@@ -1,0 +1,303 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th10_100a",
+  "resource": "data/e10.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "　　魔法の森。"
+      ],
+      "translated_lines": [
+        "　　魔法森林。"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "　　人間も妖怪も近づかない、瘴気に満ちた森。"
+      ],
+      "translated_lines": [
+        "　　人类与妖怪都难以接近的，瘴气重重的森林。"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "　　魔理沙はここに住んでいた。"
+      ],
+      "translated_lines": [
+        "　　魔理沙就在这里居住。"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "　　木材を集めて何やら始めようとしているみたいだが……？"
+      ],
+      "translated_lines": [
+        "　　她正在四处收集木材，打算开工做什么呢……？"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "魔理沙「信仰の意味は信仰してない者には判らない……か。"
+      ],
+      "translated_lines": [
+        "魔理沙  「对于没有信仰的人来说，永远不会明白信仰的意义……吗？"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "　　　　だったら信仰してみるか。"
+      ],
+      "translated_lines": [
+        "　　　   那么就试试信仰这玩意吧。"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "　　　　自分でちっちゃな神社を造ってみてな」"
+      ],
+      "translated_lines": [
+        "　　　   我就先自制一个小型的神社看看吧。」"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "魔理沙「……そう言えば神社の中身ってどうなってるんだ？"
+      ],
+      "translated_lines": [
+        "魔理沙  「……说起来神社的内部是什么构造的啊？"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "　　　　博麗神社も中は見せてくれないし……。"
+      ],
+      "translated_lines": [
+        "　　　   在博丽神社也没允许我看过……"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "　　　　神様が住む場所って事は、"
+      ],
+      "translated_lines": [
+        "　　　   既是神明居住的场所，"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "　　　　ちっちゃな座布団でも入れとけば良いんかな。"
+      ],
+      "translated_lines": [
+        "　　　   是不是放个小蒲团进去会比较好呢。"
+      ]
+    },
+    "text-011": {
+      "original_lines": [
+        "　　　　とりあえず、中に入れる神様はこの間の神様で良いや」"
+      ],
+      "translated_lines": [
+        "　　　   总而言之，希望之前那个神明能住进去就好了啊。」"
+      ]
+    },
+    "text-012": {
+      "original_lines": [
+        "神奈子「こら！」"
+      ],
+      "translated_lines": [
+        "神奈子  「喂喂！」"
+      ]
+    },
+    "text-013": {
+      "original_lines": [
+        "魔理沙「うわ！」"
+      ],
+      "translated_lines": [
+        "魔理沙  「呜哇！」"
+      ]
+    },
+    "text-014": {
+      "original_lines": [
+        "神奈子「中にそんな汚い座布団なんか入れないの！」"
+      ],
+      "translated_lines": [
+        "神奈子  「别把脏兮兮的破布团往这里面塞啊！」"
+      ]
+    },
+    "text-015": {
+      "original_lines": [
+        "魔理沙「どっから出てきたんだよ」"
+      ],
+      "translated_lines": [
+        "魔理沙  「你从哪里蹦出来的啊！」"
+      ]
+    },
+    "text-016": {
+      "original_lines": [
+        "神奈子「私の名前を冠した神社が造られれば、それは分社といって",
+        "　　　　いつでもその神社に行く事が出来るのです。"
+      ],
+      "translated_lines": [
+        "神奈子  「若是冠以我的名号造出来的神社，便是守矢分社了，",
+        "　　　   我可以随时移动到那个神社去。"
+      ]
+    },
+    "text-017": {
+      "original_lines": [
+        "　　　　貴方は私の分社を造ろうとしていたみたいですが、",
+        "　　　　その事は特に構いません。でも、造りが酷い……」"
+      ],
+      "translated_lines": [
+        "　　　   你看上去像是要为我造间分社出来，",
+        "　　　   这我倒是不怎么介意。但是，你造得太糟糕了……」"
+      ]
+    },
+    "text-018": {
+      "original_lines": [
+        "魔理沙「失礼なやっちゃな」"
+      ],
+      "translated_lines": [
+        "魔理沙  「真失礼啊你」"
+      ]
+    },
+    "text-019": {
+      "original_lines": [
+        "神奈子「そもそも、こんな人間が寄りつかない森の中に分社を",
+        "　　　　造ってどうすると言うのです」"
+      ],
+      "translated_lines": [
+        "神奈子  「而且啊，在这根本没有人接近的森林里建分社",
+        "　　　   能有什么用处啊。」"
+      ]
+    },
+    "text-020": {
+      "original_lines": [
+        "魔理沙「物は試しじゃないか。"
+      ],
+      "translated_lines": [
+        "魔理沙  「万事都需要尝试不是吗。"
+      ]
+    },
+    "text-021": {
+      "original_lines": [
+        "　　　　もしかしたら人間が森に来すぎて大変かも知れないぜ？」"
+      ],
+      "translated_lines": [
+        "　　　   说不定人们还会蜂拥而至搞得森林天翻地覆也不一定哦？」"
+      ]
+    },
+    "text-022": {
+      "original_lines": [
+        "神奈子「ある意味大変でしょうね。参拝する人間が」"
+      ],
+      "translated_lines": [
+        "神奈子  「某种程度上确实够呛啊，来参拜的人们。」"
+      ]
+    },
+    "text-023": {
+      "original_lines": [
+        "魔理沙「だって、あんただって山の上に神社を造っただろ？"
+      ],
+      "translated_lines": [
+        "魔理沙  「但是啊，你不也是把神社建在了山上吗？"
+      ]
+    },
+    "text-024": {
+      "original_lines": [
+        "　　　　あんな所人間が近寄れるわけがない」"
+      ],
+      "translated_lines": [
+        "　　　   那种地方人类一样难以接近的啦。」"
+      ]
+    },
+    "text-025": {
+      "original_lines": [
+        "神奈子「良いのですよ。"
+      ],
+      "translated_lines": [
+        "神奈子  「没关系的啦。"
+      ]
+    },
+    "text-026": {
+      "original_lines": [
+        "　　　　私の目的は山の妖怪の信仰を得る事。"
+      ],
+      "translated_lines": [
+        "　　　   我的目标是取得山上那些妖怪们的信仰。"
+      ]
+    },
+    "text-027": {
+      "original_lines": [
+        "　　　　人間の信仰は、博麗神社で得るつもりだったんだけど……」"
+      ],
+      "translated_lines": [
+        "　　　   至于人类的信仰嘛，原本是想让博丽神社接收的但是……」"
+      ]
+    },
+    "text-028": {
+      "original_lines": [
+        "　　結局、魔理沙は神社を造るのを途中で投げ出してしまった。"
+      ],
+      "translated_lines": [
+        "　　结果，魔理沙所造的神社半途弃工。"
+      ]
+    },
+    "text-029": {
+      "original_lines": [
+        "　　構造がよく判らないのと、造っているはしから神様がやって",
+        "　　きていちゃもんを付けるからであった。"
+      ],
+      "translated_lines": [
+        "　　对神社的构造不甚了解，加之建造的途中神明突然",
+        "　　来到并对她发了一大通牢骚。"
+      ]
+    },
+    "text-030": {
+      "original_lines": [
+        "　　結局魔理沙は『信仰の意味が判らない』と神奈子に訊いた。"
+      ],
+      "translated_lines": [
+        "　　魔理沙到最后也『不了解信仰的意义』于是去询问神奈子。"
+      ]
+    },
+    "text-031": {
+      "original_lines": [
+        "　　――すると神奈子はこう言った。"
+      ],
+      "translated_lines": [
+        "　　——于是神奈子是这样回答她的。"
+      ]
+    },
+    "text-032": {
+      "original_lines": [
+        "　　貴方が魔法に対して感じている思いですよ、と。"
+      ],
+      "translated_lines": [
+        "　　那就好比是你对魔法的热忱一般的感觉。"
+      ]
+    },
+    "text-033": {
+      "original_lines": [
+        "　"
+      ],
+      "translated_lines": [
+        "　　"
+      ]
+    },
+    "text-034": {
+      "original_lines": [
+        "　　Ending　No.05　　庭に神社を建てたりするのは良くある話"
+      ],
+      "translated_lines": [
+        "　　Ending No.05 把神社建在庭院里是很常见的事情"
+      ]
+    },
+    "text-035": {
+      "original_lines": [
+        "　　　　　オールクリアおめでとう！　流石だね！"
+      ],
+      "translated_lines": [
+        "　　　   　恭喜你通关成功！干得漂亮！"
+      ]
+    }
+  }
+}
